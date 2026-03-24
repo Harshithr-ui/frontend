@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | MIDNIGHT OBSIDIAN</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&amp;family=Bebas_Neue&amp;family=Dancing+Script:wght@400;700&amp;family=Barlow+Condensed:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#3e382e",
+              "secondary-container": "#594414",
+              "on-surface": "#ece1d3",
+              "inverse-on-surface": "#353026",
+              "error": "#ffb4ab",
+              "tertiary-fixed-dim": "#a7c8ff",
+              "surface-tint": "#d39e17",
+              "on-secondary-fixed-variant": "#594414",
+              "on-secondary-fixed": "#261900",
+              "on-error-container": "#ffdad6",
+              "surface-container-lowest": "#120e06",
+              "on-tertiary-container": "#003c74",
+              "on-primary-container": "#ffffff",
+              "on-primary-fixed": "#261900",
+              "surface-container-high": "#2f2920",
+              "on-tertiary": "#003060",
+              "on-surface-variant": "#d3c5ae",
+              "secondary-fixed": "#ffdea2",
+              "tertiary-fixed": "#d5e3ff",
+              "surface-variant": "#3a342a",
+              "on-primary": "#000000",
+              "secondary": "#e2c287",
+              "tertiary-container": "#6da8fc",
+              "on-error": "#690005",
+              "on-secondary-container": "#cfb178",
+              "primary-container": "#d39e17",
+              "on-background": "#ece1d3",
+              "tertiary": "#a7c8ff",
+              "surface": "#1a1710",
+              "inverse-surface": "#ece1d3",
+              "background": "#211d11",
+              "surface-dim": "#17130b",
+              "secondary-fixed-dim": "#e2c287",
+              "on-secondary": "#402d01",
+              "on-tertiary-fixed": "#001c3b",
+              "surface-container-low": "#211d11",
+              "error-container": "#93000a",
+              "surface-container-highest": "#3a342a",
+              "outline-variant": "#4f4634",
+              "on-primary-fixed-variant": "#5c4200",
+              "inverse-primary": "#7a5900",
+              "primary-fixed-dim": "#f7be3a",
+              "primary-fixed": "#ffdea2",
+              "on-tertiary-fixed-variant": "#004787",
+              "outline": "#9c8f7a",
+              "surface-container": "#241f16",
+              "primary": "#d39e17"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"],
+              "display": ["Bebas Neue"],
+              "signature": ["Dancing Script"],
+              "condensed": ["Barlow Condensed"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(211, 158, 23, 0.4);
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            inset: 0;
+        }
+        .rotated-tab {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+        body {
+            background-color: #211d11;
+            color: #ece1d3;
+            scroll-behavior: smooth;
+        }
+        @keyframes bounce-slow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(10px); }
+        }
+        .animate-bounce-slow {
+            animation: bounce-slow 3s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-6 bg-transparent backdrop-blur-md dark:bg-[#211d11]/80 shadow-2xl">
+<div class="font-['Bebas_Neue'] text-3xl tracking-tighter text-[#d39e17]">MIDNIGHT OBSIDIAN</div>
+<div class="hidden md:flex gap-12">
+<a class="font-['Plus_Jakarta_Sans'] tracking-[0.2em] uppercase text-xs font-bold text-white/70 hover:text-[#d39e17] transition-colors" href="#">Destinations</a>
+<a class="font-['Plus_Jakarta_Sans'] tracking-[0.2em] uppercase text-xs font-bold text-[#d39e17] border-b-2 border-[#d39e17] pb-1" href="#">Experiences</a>
+<a class="font-['Plus_Jakarta_Sans'] tracking-[0.2em] uppercase text-xs font-bold text-white/70 hover:text-[#d39e17] transition-colors" href="#">The Journal</a>
+<a class="font-['Plus_Jakarta_Sans'] tracking-[0.2em] uppercase text-xs font-bold text-white/70 hover:text-[#d39e17] transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#d39e17] cursor-pointer">language</span>
+<button class="bg-[#d39e17] text-[#211d11] font-['Plus_Jakarta_Sans'] tracking-[0.2em] uppercase text-xs font-bold px-8 py-3 hover:brightness-110 transition-all duration-500 ease-in-out">Inquire</button>
+</div>
+</nav>
+<!-- Side Navigation Dot Indicator -->
+<div class="fixed right-8 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-6 items-center">
+<a class="bg-[#d39e17] scale-150 opacity-100 rounded-full w-2 h-2 transition-all" href="#hero" title="Welcome"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-1" title="Air Tickets"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-2" title="Visa Assistance"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-3" title="Travel Insurance"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-4" title="Corporate Services"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-5" title="Customs Services"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-6" title="Car Rentals"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-7" title="Domestic Holidays"></a>
+<a class="bg-white/30 scale-100 opacity-50 rounded-full w-2 h-2 hover:scale-125 hover:opacity-80 transition-all" href="#section-8" title="International Holidays"></a>
+</div>
+<!-- Right Sideways Tab -->
+<div class="fixed left-0 top-1/2 -translate-y-1/2 z-40 bg-primary/10 backdrop-blur-md border-y border-r border-white/10 px-2 py-8 group cursor-pointer transition-all hover:bg-primary/20">
+<span class="rotated-tab font-headline text-[10px] tracking-[0.5em] uppercase font-bold text-primary">EXPLORE</span>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="hero">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-[0.3] grayscale-[0.2]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHXbE9e7A48B77N9V85G00F1zV-F2eZ3YV-C5E0G7I4K5_9_2D4E3F4G5H6I7J8K9L0M1N2O3P4Q5R6S7T8U9V0W1X2Y3Z'); background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDlgZLFf5payvzEnN2vzZD3t3z1PZ9bcyjqjsp1BlnNW0wI7w3ADKBNM9WCKp_-GPMgKfy0SVmX9Cl6r1JbyturLisu32B3Y0eQtJnpNgWjDy2DZCLT8WG0S6Xxqfcq-aLG5_OOYQoODMf2DyC48qg3mZK5VZ6_Ozse6d4vTxgiz8EANoIcFb_SKjH1cT4bYR3qX5C9XqnC4j4ba57pSzAZOPyM-SJ9vGuHl2Tv1H2dDoi_v_iFmAWq74Ifv3V3gtaMZQOXako1gJ61');"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-background"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12 text-center">
+<div class="inline-flex items-center gap-4 mb-8">
+<div class="h-[1px] w-12 bg-primary"></div>
+<span class="font-condensed text-[10px] tracking-[0.6em] uppercase text-primary font-bold">Our Services</span>
+</div>
+<div class="relative mb-12">
+<h1 class="font-display text-[#d39e17] text-[15vw] md:text-[18vw] leading-none tracking-tighter uppercase select-none opacity-90">SERVICES</h1>
+<span class="font-signature text-white text-4xl md:text-7xl absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 whitespace-nowrap drop-shadow-2xl">Curated Excellence</span>
+</div>
+<p class="font-headline text-lg md:text-2xl text-on-surface/80 tracking-widest uppercase max-w-2xl mx-auto leading-relaxed border-t border-white/10 pt-8">
+                    Bespoke Journeys Crafted for the Discerning Explorer
+                </p>
+</div>
+<a class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 group cursor-pointer" href="#section-1">
+<span class="font-condensed text-[10px] tracking-[0.5em] uppercase text-white/40 group-hover:text-primary transition-colors">Scroll to Discover</span>
+<span class="material-symbols-outlined text-primary text-3xl animate-bounce-slow">keyboard_double_arrow_down</span>
+</a>
+</section>
+<!-- Section 1: Air Tickets -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-1">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-50 grayscale-[0.2]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtW0Faa2bxo4c7WzKrJ3sq_AZjpotrJdB7ZxLW6jo8z8F36sD_gyZ728eDDX-72U04usHaSR6wMB6KKwyAO1x1X58uCNzBeFGu6BazVfuwZmgSC-_6woJ6sWnseXEjjYY5wYewZXQ3OCwXizqcOO1IQEm-9vY3qs2D9f8p7W7qIhYnGYNqFyFnyqAiNeRK4oa1ooSF1-zs14MCE0b0Txk66FBiOSrdZwmaAb-b-fk0crEFXKZIuBMXTd5XoRtVCKTjDJkaRVxcEPfV');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12 pt-24">
+<div class="max-w-6xl mx-auto">
+<span class="font-signature text-white text-4xl md:text-6xl absolute -top-12 left-4 md:left-20 z-20 opacity-90 drop-shadow-lg">Fly Anywhere, Anytime</span>
+<h2 class="font-display text-[#d39e17] text-[10vw] md:text-[12vw] leading-none tracking-tighter uppercase mb-8">Air Tickets</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-end">
+<div class="space-y-6">
+<p class="font-headline text-lg text-on-surface/80 leading-relaxed max-w-md">
+                                Elevating the journey before you even leave the ground. Our global network ensures access to premier cabins and exclusive flight paths tailored to your itinerary.
+                            </p>
+<button class="bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-10 py-4 hover:brightness-110 transition-all shadow-2xl">Book This Service</button>
+</div>
+<div class="grid grid-cols-2 gap-8 border-l border-white/10 pl-12 py-4">
+<div>
+<h4 class="text-primary font-display text-2xl uppercase tracking-widest">Global Reach</h4>
+<p class="text-xs text-white/50 tracking-widest uppercase mt-2">Connecting 180+ Hubs</p>
+</div>
+<div>
+<h4 class="text-primary font-display text-2xl uppercase tracking-widest">First Class</h4>
+<p class="text-xs text-white/50 tracking-widest uppercase mt-2">Curated In-flight Care</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Visa Assistance -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-2">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-40 grayscale-[0.3]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB73OIJwNxtFZGnXeYi-qt7VYDoGOkE8kfKKlNEo7hzhnxmlbvcqFtwMFbSaU-VtWVmUu_5LhDtNU_x7a_5YGMHg9qZWltJT6ufExPCDAMpN_o45Jkv3Z2DDcFIj4EsJEn3-AC7NLXEpSnBwm_oThlR9iUdL3Lo2hWraJ10HAV8865-jCnzVyh-agvny4_BzmvH35qoqqDKSedMa2-XQwh3QXdm3PajkIKxOc6Ss0L7PZlS6b3gNQYbrNq704S5maAPxnF2mWyUv_JJ');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12">
+<div class="max-w-6xl mx-auto flex flex-col items-end text-right">
+<span class="font-signature text-white text-4xl md:text-6xl absolute -top-12 right-20 z-20 opacity-90">Hassle-Free Processing</span>
+<h2 class="font-display text-[#d39e17] text-[10vw] md:text-[12vw] leading-none tracking-tighter uppercase mb-8">Visa Assistance</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+<div class="grid grid-cols-2 gap-8 border-r border-white/10 pr-12 py-4 order-2 md:order-1 text-left">
+<div>
+<h4 class="text-primary font-display text-2xl uppercase tracking-widest">Fast Track</h4>
+<p class="text-xs text-white/50 tracking-widest uppercase mt-2">Priority Government Filings</p>
+</div>
+<div>
+<h4 class="text-primary font-display text-2xl uppercase tracking-widest">Concierge</h4>
+<p class="text-xs text-white/50 tracking-widest uppercase mt-2">Dedicated Case Managers</p>
+</div>
+</div>
+<div class="space-y-6 order-1 md:order-2">
+<p class="font-headline text-lg text-on-surface/80 leading-relaxed max-w-md ml-auto">
+                                Navigating complex international borders with ease. Our legal team simplifies documentation, ensuring your entry into over 150 countries is seamless.
+                            </p>
+<button class="bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-10 py-4 hover:brightness-110 transition-all shadow-2xl">Book This Service</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Travel Insurance -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-3">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-50" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAih4Bkqgfe42FBFHOkQr0in1svOwQjDK4sT9Vk9dbaBpL8d4Ffl2ZqfihNwIZWoQI5tg6_ZWw-XtmKYLLep8UduLCGsPt_kRTMa3PRnAAW3Y8mBTRkvuhFI5E450JU-dL6xYRtIo5eIceTWH5aLWhxE-PpJXAUfZz570_uNSaSuBr8ub03R9Al09LK6tZrt9ruyJFjpMS83f7p0rHvNmxW7LLsOkFXuzjkCul06UqTquByHhDr2fYPR4cjBpnAqAVUEk3STWfJBoiC');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12">
+<div class="max-w-6xl mx-auto">
+<span class="font-signature text-white text-4xl md:text-6xl absolute -top-12 left-10 z-20">Travel with Confidence</span>
+<h2 class="font-display text-[#d39e17] text-[10vw] md:text-[12vw] leading-none tracking-tighter uppercase mb-8">Insurance</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div class="space-y-6">
+<p class="font-headline text-lg text-on-surface/80 leading-relaxed">
+                                Beyond the basics. We provide comprehensive protection that covers elite medical emergencies, luxury item loss, and high-stakes cancellations.
+                            </p>
+<button class="bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-10 py-4 hover:brightness-110 transition-all shadow-2xl">Book This Service</button>
+</div>
+<div class="bg-white/5 backdrop-blur-xl p-12 flex flex-col justify-between">
+<div class="space-y-4">
+<div class="flex justify-between items-center border-b border-white/10 pb-4">
+<span class="text-xs tracking-[0.4em] uppercase opacity-50">Coverage</span>
+<span class="text-primary font-display text-xl">$2M+ Premium</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/10 pb-4">
+<span class="text-xs tracking-[0.4em] uppercase opacity-50">Global Support</span>
+<span class="text-primary font-display text-xl">24/7 Hotline</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Corporate Services -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-4">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-40" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDM4mFWe54J7RW2_FyoRsfBboyr7-615ZxCGwQVTh4itWoZW_Nw-ixSfJczbYt5iLcOXtb2Qi2Knn6VOYZfm8-J-QYhIunSHq9oGx5OzIrVugYnjpGms9D0NOhPHdrOnMd5mtAI_v7dWAGPRIiHv7UztHstWeSsu71Em_8Z5CmbouzArv-g8TGxgGQrKxpTxaCB5v_FyZClGjcZL5MBhS5Xz8M4IozHj87G5E3AQbSDLsMGxMAl--F4kQ8HDJN4n0pBgP5YJ-nSSBsK');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12">
+<div class="max-w-6xl mx-auto flex flex-col items-center text-center">
+<span class="font-signature text-white text-4xl md:text-6xl mb-[-2rem] z-20 opacity-80">Smart Business Solutions</span>
+<h2 class="font-display text-[#d39e17] text-[10vw] md:text-[12vw] leading-none tracking-tighter uppercase mb-12">Corporate</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 w-full max-w-4xl">
+<div class="p-8 border border-white/10 hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">analytics</span>
+<h3 class="font-display text-xl uppercase tracking-widest text-white mb-2">Policy Optimization</h3>
+<p class="text-xs text-white/50 leading-relaxed uppercase tracking-tighter">Maximize efficiency with data-driven travel logistics.</p>
+</div>
+<div class="p-8 border border-white/10 hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">group</span>
+<h3 class="font-display text-xl uppercase tracking-widest text-white mb-2">MICE Events</h3>
+<p class="text-xs text-white/50 leading-relaxed uppercase tracking-tighter">Bespoke conferences and incentive tours globally.</p>
+</div>
+<div class="p-8 border border-white/10 hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">receipt_long</span>
+<h3 class="font-display text-xl uppercase tracking-widest text-white mb-2">Expense Mgmt</h3>
+<p class="text-xs text-white/50 leading-relaxed uppercase tracking-tighter">Unified billing for global corporate enterprises.</p>
+</div>
+</div>
+<button class="mt-16 bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-12 py-5 hover:brightness-110 transition-all">Book This Service</button>
+</div>
+</div>
+</section>
+<!-- Section 5: Customs Services -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-5">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-50 grayscale-[0.5]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCM274Rk5aJPZFqfvvpmsp6SdvAIDEuTmzrqXWlQ0Se5wQakxiXkDcnBA2HDZ8sKKw3DQne7LUhZZNPVubNCaA1JOz_ufUBGa_iPCUT1Y9yiRFKbY0TZIG3tRRPbHQmsur1NRAJMCh16piyKcRwGYSj-hl3bQOT7kGmqLLeOp8IXKoQYK5kG5uwEtA9tnBf_xfMq2dF1mx7-7HBbbxPqPqT0uf4p3Eb80af32iIuWWLHR2Cd-XLZn9ZfnQkG5KY14vP5x1cW6Plz7lU');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12">
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20">
+<div>
+<span class="font-signature text-white text-4xl md:text-5xl block mb-2">Smooth Clearance</span>
+<h2 class="font-display text-[#d39e17] text-[8vw] md:text-[10vw] leading-none tracking-tighter uppercase mb-8">Customs</h2>
+<p class="font-headline text-lg text-on-surface/70 leading-relaxed mb-10">
+                            Elite cargo and personal goods logistics. We manage the delicate complexities of international import and export laws for your valuables.
+                        </p>
+<button class="bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-10 py-4 hover:brightness-110 transition-all shadow-2xl">Book This Service</button>
+</div>
+<div class="flex flex-col justify-center space-y-8">
+<div class="group border-l-4 border-primary/20 hover:border-primary pl-8 transition-all">
+<h4 class="font-display text-2xl uppercase tracking-widest text-white">White-Glove Handling</h4>
+<p class="text-sm text-white/50 mt-2 uppercase tracking-wide">For fine art and luxury assets.</p>
+</div>
+<div class="group border-l-4 border-primary/20 hover:border-primary pl-8 transition-all">
+<h4 class="font-display text-2xl uppercase tracking-widest text-white">Duty Optimization</h4>
+<p class="text-sm text-white/50 mt-2 uppercase tracking-wide">Strategic tax and tariff management.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Car Rentals -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-6">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-40" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFRX9YHgbv8G8ch355XwSEd42QF7Iby7-KalD9Yieas8TVjXlPXY9r_wF5_31yn7ZLgPuQSx3cukc-Im7-L4L2R0Hs3AxoO1749E2pCLY3gEOesG3_v1SzedVlkk7lc_6S3sSZW5-llHhx1ESuM-F6SM8DeHZp5GzAkzu0a_Z6pIcqQc8NMg7aDjQyE1P3bu4R5j_HW4BnIu-LkTQKzsup9nMyiRFnmoynnNV50URZ29DGKxAqs06vj3KElW9ENhDDPIhQm7KurR67');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12 text-center">
+<span class="font-signature text-white text-5xl mb-[-1rem] block">Your Ride, Your Schedule</span>
+<h2 class="font-display text-[#d39e17] text-[12vw] leading-none tracking-tighter uppercase mb-4">Car Rentals</h2>
+<div class="max-w-4xl mx-auto mt-12 grid grid-cols-1 md:grid-cols-2 gap-12 text-left bg-black/20 backdrop-blur-md p-12 border border-white/5">
+<div>
+<h4 class="text-primary font-display text-3xl uppercase tracking-widest mb-4">Luxury Fleet</h4>
+<p class="text-sm text-on-surface/80 leading-relaxed uppercase tracking-wider mb-6">Access to the world's most prestigious marques: Bentley, Rolls-Royce, and high-performance supercars in every major city.</p>
+<ul class="text-[10px] tracking-[0.2em] uppercase text-white/40 space-y-2">
+<li>+ Chauffeur Options</li>
+<li>+ Armored Transport</li>
+<li>+ Airport Concierge</li>
+</ul>
+</div>
+<div class="flex flex-col justify-center items-center md:items-end">
+<p class="font-signature text-white text-3xl mb-8 text-center md:text-right">Drive the Extraordinary</p>
+<button class="bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-10 py-4 hover:brightness-110 transition-all shadow-2xl">Book This Service</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Domestic Holidays -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-7">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-50 grayscale-[0.2]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBEgtRHaeImRJCyUtRdxeZk1r3EvBBealZdOiGVsWfpeCHEl_R0VtWorQ1Y1W1MqgF_5dkqLvdfZmTRZzlYqPTFoDXzN6esJ2qTuvVjWVzuk3gcibTfJxKX5h-ymkA37Sjpc_XgFL4jj336qToRgAA1W_ZdWy_cpFpXfF12gEqyecTDIJGzfEA9XG4oo_9NjNHQ_hSV1HpsT97PneAPBizKC6GjKXKT9EesxSVzm4OfeDeHbBGpghRapxOlhIGymVmNn6R3FsJgXRl7');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12">
+<div class="max-w-6xl mx-auto">
+<span class="font-signature text-white text-5xl md:text-7xl absolute -top-16 left-0 z-20 opacity-80">Discover India</span>
+<h2 class="font-display text-[#d39e17] text-[10vw] md:text-[13vw] leading-none tracking-tighter uppercase mb-12">Domestic</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+<div class="space-y-8">
+<p class="font-headline text-xl text-white/90 leading-relaxed">Unveiling the hidden soul of the subcontinent. From the palaces of Rajasthan to the serene backwaters of Kerala.</p>
+<button class="bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-12 py-5 hover:brightness-110 transition-all">Book This Service</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-[3/4] bg-surface-container relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="majestic taj mahal at dawn with soft pink and orange sky reflected in the still water of the pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_2U150PRfl12h88t2rzmkdwCsOghwnWIxha7WMLMCtYp45m61oyMRvXochj3PGwdMsZuHj5eeX0ubXb6VV1l048uO7hCyDA0BrAAe5OCw2M3kJ2eu1j4MPil8Rp3NOUVMCDKxNDqSWSeKdogJ15--44vF0GGIuCbVqnsCGR3SPXMZP1jj66dnMUDktxiwv9pV_2KTO4z88LvYkSEhNE1Fs-VRb4T4qCgtJmSETssfHnynfL0ey2rpEmLTlsG5H8MtQh0b6vTCJATQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
+<span class="text-[10px] tracking-widest uppercase text-white/60">Heritage Trails</span>
+</div>
+</div>
+<div class="aspect-[3/4] bg-surface-container mt-8 relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="peaceful backwaters of kerala with a traditional houseboat floating on calm green water surrounded by coconut palms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChXBPKdBsQSO_UQvMMTf9-jLCSyqO85TI1NqIsY_5vStgV9oD6o2exRGWnm7mTnjrlDTSfn_xRuC4Gow5BTyzij_Rfo39eVG_zq5NZw_zr7rAEu9mPZ5j6aLH-1eGo4QleiZD11ER-Q1GbicXTBZge9BhbrqduRP4fpRgce8RrAVbNmYKmUfz9X-IxXWpgDBBxCs58gG1Mq5wuWh1YmMqFG_n5OMT9j2wndxB8onr1_Y5NASgOdwn3prQcLy85wc3-2AAeE0Z0wI-k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
+<span class="text-[10px] tracking-widest uppercase text-white/60">Nature Retreats</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 8: International Holidays -->
+<section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden" id="section-8">
+<div class="absolute inset-0 z-0">
+<div class="parallax-bg brightness-40" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAw5dsdUNiCQV_4XhXlxAVSIS925sEOBpxn4aE_uODpANt0PzTmv29IbmDsZDG3jzY7FZsXR3x92PIs6T3PzoJG8wDQ1Hb8GJ2nrxSbGSQYD2sKq-U9bPVsStPIHn3lCC1HYnrIvoASQv_QMXmOQJVwZeNVl6YEtKNkvA13wVzqT4ZSHyw8NQ7oKWMzEkPZu9XGBPJOIXXQUa6X4jaMwGSp4W3LCoGD_8Ie4FNXsg3Go4PbnVYGLBd-6fIgEf6xBEGMAIAx06cys1TW');"></div>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 container mx-auto px-12">
+<div class="max-w-6xl mx-auto flex flex-col items-center">
+<span class="font-signature text-white text-4xl md:text-6xl mb-[-2rem] z-20">The World is Closer</span>
+<h2 class="font-display text-[#d39e17] text-[10vw] md:text-[12vw] leading-none tracking-tighter uppercase mb-12">International</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 w-full h-[300px]">
+<div class="relative group overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110" data-alt="scenic view of the swiss alps with snow capped mountains and a small alpine village in the foreground" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvONaf2zmtiXwWZGXvYe7ohnkMXjsDvpsYUdS_xYCANd-kZx2WHSsIVda0dXy_mdCmb6VaCn5MGZS_Xrhs0QlhBErvgosWHDANWKDwPXQhmGYx2_4tziJ__ZaQ8lXYjTfIAE8bJnLTKNCKeGHKbLGfplmGdsuAVpjsWejAI4JqtK0Xd_nNZ0aQ1bqnlihXhN8a3DmGH9lmiqydjFTDmpDyqTum2I4mPyA4XK9rWyXMpfgNPaqGZLDEj4Pk044pdl4o7MKP4HkZ5a44"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<span class="font-display text-2xl text-white uppercase tracking-widest group-hover:text-primary transition-colors">Europe</span>
+</div>
+</div>
+<div class="relative group overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110" data-alt="luxury overwater villas in the maldives with crystal clear turquoise water and a bright blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNzlInN63LYRClqlk-bRO-rEg4HJHfJwaEcamytB6ogFEydq3rgXeLetXeiqtP_fmaD45n7RK8682nlFicMdZoo0JWc5u6JeQ8unuKk8u4_HZw-nkWDf12Ird_Xn9jLvMG9qVHpJa-lrZ-cp8ITa1A6Wi3iL3GDB_GDKcgYnR6qYVRCa7VGIVYcaqtjmZ5NRmXmidudSW5lxa2X3nfc093ZLtbzX7gyLVEX7fH28uTLzOCBACrnZacoM55hTYBGxzVENEIYjZu0svc"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<span class="font-display text-2xl text-white uppercase tracking-widest group-hover:text-primary transition-colors">Tropics</span>
+</div>
+</div>
+<div class="relative group overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110" data-alt="modern urban cityscape of tokyo at night with neon signs and glowing skyscraper windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOfm6qkudTJXfgCbEFd2iTYh2QAAA61p4QJ-78wMcasjDQcSjG-hIKeatFe60PNOT-hVOcnAWYNnBvpN14Zk4rak9tg4dtN2ieEuzcNe6P9gbMmVQGGLE-_-nj-7FBgcowPI05IRHJ5MD1hDd5GBEqzjLbnbkRSAnQH_wWldOpFX3NUU6f85a1-EEuwLeWKf0dnvvivFDJsza7OdVJTo3YPdy2CSVHh7ytgNQaGcMqRnbghdcgPG9XVsav5YNrswoum04BTDKnYr4Q"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<span class="font-display text-2xl text-white uppercase tracking-widest group-hover:text-primary transition-colors">Metropolis</span>
+</div>
+</div>
+<div class="relative group overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110" data-alt="dramatic sunset in the african savannah with silhouettes of acacia trees against an orange and purple sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW2b3wynr6sbf9q9OUUHWQK1ySs60DH5bzhs8TWml8SKb6RdQhtjjBSAPgjHVuqlri4LVrzRumiAi3OKW18dD4peuxt7_WdJui5h_TQcKd34bD4YHgqBlN6BLj4Rj0SgAlBgtjmYcOnvTnjBFrLZB_SLYWg_01TPj_j-Y469apIiKp2xg5c-8lIeReOu_duNiwKzWbLrlS5a5KpiVcGQiBvgeNvwWBGB3CxDQdyY2wE_GbUmIb293x1fZE4AxnscIRyfLUDQQmK4cC"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<span class="font-display text-2xl text-white uppercase tracking-widest group-hover:text-primary transition-colors">Wilderness</span>
+</div>
+</div>
+</div>
+<button class="mt-16 bg-primary text-on-primary font-headline tracking-[0.2em] uppercase text-xs font-bold px-12 py-5 hover:brightness-110 transition-all">Book This Service</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Cinematic Footer -->
+<footer class="relative w-full py-24 px-12 bg-[#1a1710] border-t border-white/10 overflow-hidden">
+<div class="absolute -top-12 -left-12 opacity-5 pointer-events-none">
+<h2 class="font-['Bebas_Neue'] text-[15rem] leading-none text-white whitespace-nowrap">OBSIDIAN</h2>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-end w-full max-w-screen-2xl mx-auto relative z-10">
+<div class="w-full md:w-1/3 space-y-8 mb-16 md:mb-0">
+<h3 class="font-['Bebas_Neue'] text-4xl text-[#d39e17] tracking-tight">ADVAGADHOLIDAYS.INC</h3>
+<p class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-white/60 leading-relaxed max-w-xs">
+                    Curating transcendent journeys for the world's most discerning explorers since 1998. Every detail, orchestrated with precision.
+                </p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-white/30 hover:text-primary cursor-pointer transition-colors">public</span>
+<span class="material-symbols-outlined text-white/30 hover:text-primary cursor-pointer transition-colors">podcasts</span>
+<span class="material-symbols-outlined text-white/30 hover:text-primary cursor-pointer transition-colors">verified_user</span>
+</div>
+</div>
+<div class="w-full md:w-2/3 flex flex-col items-end">
+<div class="flex flex-wrap gap-x-12 gap-y-6 mb-12 text-right">
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase text-white/40 hover:text-[#d39e17] transition-all transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase text-white/40 hover:text-[#d39e17] transition-all transition-colors" href="#">Terms of Service</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase text-white/40 hover:text-[#d39e17] transition-all transition-colors" href="#">Sustainability</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase text-white/40 hover:text-[#d39e17] transition-all transition-colors" href="#">Press Kin</a>
+</div>
+<div class="w-full border-t border-white/5 pt-8 text-right">
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] tracking-[0.5em] uppercase text-white/20">© 2024 MIDNIGHT OBSIDIAN LUXURY TRAVEL. ALL RIGHTS RESERVED.</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 right-12 translate-y-1/2 opacity-5 pointer-events-none">
+<h2 class="font-['Bebas_Neue'] text-[18rem] leading-none text-white whitespace-nowrap">LUXURY</h2>
+</div>
+</footer>
+</body></html>

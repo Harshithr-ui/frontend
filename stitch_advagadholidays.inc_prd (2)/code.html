@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Patagonia Peaks | MIDNIGHT OBSIDIAN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Bebas+Neue&amp;family=Dancing+Script:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#d39e17",
+                        "surface": "#1a1710",
+                        "on-tertiary": "#003060",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#3a342a",
+                        "surface-container-low": "#211d11",
+                        "primary-fixed-dim": "#f7be3a",
+                        "surface-container-highest": "#3a342a",
+                        "tertiary": "#a7c8ff",
+                        "surface-container-lowest": "#120e06",
+                        "surface-container": "#241f16",
+                        "tertiary-fixed": "#d5e3ff",
+                        "outline-variant": "#4f4634",
+                        "on-primary-fixed-variant": "#5c4200",
+                        "on-secondary-container": "#cfb178",
+                        "on-primary-fixed": "#261900",
+                        "on-primary": "#000000",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed-variant": "#004787",
+                        "on-secondary-fixed": "#261900",
+                        "primary": "#d39e17",
+                        "surface-bright": "#3e382e",
+                        "inverse-primary": "#7a5900",
+                        "on-background": "#ece1d3",
+                        "error-container": "#93000a",
+                        "on-primary-container": "#ffffff",
+                        "on-secondary-fixed-variant": "#594414",
+                        "inverse-on-surface": "#353026",
+                        "surface-container-high": "#2f2920",
+                        "on-surface": "#ece1d3",
+                        "on-secondary": "#402d01",
+                        "on-surface-variant": "#d3c5ae",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#a7c8ff",
+                        "surface-dim": "#17130b",
+                        "tertiary-container": "#6da8fc",
+                        "inverse-surface": "#ece1d3",
+                        "background": "#211d11",
+                        "primary-fixed": "#ffdea2",
+                        "secondary-container": "#594414",
+                        "on-tertiary-fixed": "#001c3b",
+                        "on-tertiary-container": "#003c74",
+                        "secondary-fixed-dim": "#e2c287",
+                        "secondary": "#e2c287",
+                        "outline": "#9c8f7a",
+                        "secondary-fixed": "#ffdea2",
+                        "surface-tint": "#d39e17"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"],
+                        "bebas": ["Bebas Neue"],
+                        "dancing": ["Dancing Script"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bebas-font { font-family: 'Bebas Neue', cursive; }
+        .jakarta-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .dancing-font { font-family: 'Dancing Script', cursive; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary selection:text-on-primary min-h-screen">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-8 py-6 bg-transparent backdrop-blur-md">
+<div class="text-2xl font-black tracking-[0.2em] text-[#d39e17] bebas-font">MIDNIGHT OBSIDIAN</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-white/70 hover:text-[#d39e17] cursor-pointer transition-all">bookmark</span>
+<span class="material-symbols-outlined text-white/70 hover:text-[#d39e17] cursor-pointer transition-all">share</span>
+</div>
+</header>
+<main class="relative pb-32">
+<!-- Section 1: Hero Block -->
+<section class="relative h-[870px] w-full overflow-hidden flex flex-col justify-end">
+<div class="absolute inset-0 z-0">
+<img alt="Patagonia Peaks" class="w-full h-full object-cover brightness-[0.6] scale-105" data-alt="dramatic jagged granite peaks of Torres del Paine rising above a turquoise lake with low dramatic clouds and cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQvpW73bavL-JQ81YxxgNrx3xTLh4MzNGNaEOoagK_3o3nRC9fQTfo5yBnc8k5Mk1I7MHZ93sBiFSd4YiCcB_ObZ2_Va4itwtM936IYo_K-m3eYo1BB7G5to3OSIu_A6tunvwWniE93B6YguMHeH4tRvSrEMoxPbyaWh1ALTLDMbALeKnB96Opj_jDjQWn1zmMrj2JeR-cbuVOXWMGpGdUm392uvuDGG2dscXQi634V2gKGGDLoWnHyNRP2jx-ajXsoZGsHj5PKfNj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-black/40"></div>
+</div>
+<div class="relative z-10 px-8 md:px-20 pb-16 max-w-7xl mx-auto w-full">
+<div class="flex flex-wrap gap-3 mb-6">
+<span class="px-4 py-1.5 bg-primary text-on-primary text-[10px] font-bold tracking-[0.2em] uppercase rounded-sm">Best Seller</span>
+<span class="px-4 py-1.5 bg-white/10 backdrop-blur-md text-white text-[10px] font-bold tracking-[0.2em] uppercase rounded-sm border border-white/20">International</span>
+</div>
+<h1 class="text-[12vw] md:text-[8rem] leading-[0.85] bebas-font tracking-tighter text-on-surface mb-4">
+                    PATAGONIA <span class="text-primary">PEAKS</span>
+</h1>
+<div class="flex flex-col md:flex-row md:items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<span class="text-lg font-medium tracking-wide">Chile &amp; Argentina</span>
+</div>
+<div class="flex items-center gap-1 bg-white/5 backdrop-blur-xl px-4 py-2 rounded-full border border-white/10">
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold">4.9</span>
+<span class="text-white/40 text-sm ml-1">(128 Reviews)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Quick Stats Strip -->
+<section class="relative z-20 -mt-10 px-8 max-w-7xl mx-auto">
+<div class="glass-card grid grid-cols-2 md:grid-cols-5 gap-8 p-10 rounded-sm">
+<div class="flex flex-col gap-2">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-bold">Duration</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<span class="font-semibold">10 Days</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 border-l border-white/10 pl-8">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-bold">Destination</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">public</span>
+<span class="font-semibold">2 Countries</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 border-l border-white/10 pl-8">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-bold">Group Size</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">groups</span>
+<span class="font-semibold">2 - 10 Pers.</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 border-l border-white/10 pl-8">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-bold">Season</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">sunny</span>
+<span class="font-semibold">Oct - Mar</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 border-l border-white/10 pl-8">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-bold">Category</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">landscape</span>
+<span class="font-semibold">Adventure</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Description -->
+<section class="px-8 mt-32 max-w-3xl mx-auto text-center">
+<span class="dancing-font text-3xl text-primary block mb-4">A Cinematic Journey</span>
+<h2 class="bebas-font text-5xl tracking-[0.1em] mb-8">WHERE THE WORLD ENDS</h2>
+<p class="text-xl leading-relaxed text-on-surface/80 jakarta-font font-light">
+                Witness the raw, untamed majesty of the Southern Andes. This curated expedition takes you through the granite spires of <span class="text-white font-bold italic">Torres del Paine</span> and the thunderous ice walls of <span class="text-white font-bold italic">Perito Moreno</span>. Experience the silence of the Patagonian steppe, where the wind tells stories of gauchos and glaciers that have stood for millennia.
+            </p>
+</section>
+<!-- Section 4: Highlights -->
+<section class="px-8 mt-32 max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16">
+<div class="space-y-8">
+<h3 class="bebas-font text-3xl tracking-widest text-primary">Expedition Highlights</h3>
+<div class="grid gap-6">
+<div class="flex items-start gap-4 p-6 bg-surface-container rounded-sm transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-primary text-3xl">verified</span>
+<div>
+<h4 class="font-bold mb-1">Paine Massif Sunset</h4>
+<p class="text-sm text-on-surface/60">Witness the granite towers glow in fiery orange from the best hidden viewpoints.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 bg-surface-container rounded-sm transition-transform hover:-translate-y-1">
+<span class="material-symbols-outlined text-primary text-3xl">ice_skating</span>
+<div>
+<h4 class="font-bold mb-1">Glacier Mini-Trekking</h4>
+<p class="text-sm text-on-surface/60">Strap on crampons and walk across the ancient blue ice of Big Ice Perito Moreno.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-sm overflow-hidden h-[400px]">
+<img alt="Glacier Detail" class="w-full h-full object-cover grayscale brightness-75 hover:grayscale-0 transition-all duration-700" data-alt="dramatic close up of deep blue glacial ice with sharp edges and intricate patterns under soft cold lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo2Xk3fHZERtpQosVQG7MWi_c31Tddjt7Q3dnLsA4BZ2VzfDdtZA87yuBetElTR3xpZxoGm1NLn29Ud1va5UVv0qVN_9BbVmu6tc3SAf--2vG2GCfGY1f18Jk4ndT3NwiHYxw83qTdKwzLpS2WzpQ2ry8TjazHIK42IlCoCGSOewua-LlJJBCpas0NrRaP7EuljnrJQ32AMB0AL4QoeVLY05DqaqVTtGKX8ZRvvnXZSD_2kd1QOGUX4W6QcK0mWVQoCYB9YgQGP68K"/>
+</div>
+</div>
+</section>
+<!-- Section 6: Itinerary -->
+<section class="px-8 mt-40 max-w-5xl mx-auto">
+<h2 class="bebas-font text-5xl tracking-[0.2em] text-center mb-20">DAILY JOURNEY</h2>
+<div class="relative space-y-12">
+<!-- Vertical Line -->
+<div class="absolute left-4 top-0 bottom-0 w-[1px] bg-white/10 hidden md:block"></div>
+<!-- Day 1 (Expanded) -->
+<div class="relative pl-0 md:pl-16">
+<div class="absolute left-[-10px] top-4 w-5 h-5 bg-primary rounded-full ring-8 ring-background hidden md:block"></div>
+<div class="bg-surface-container border-l-4 border-primary p-8">
+<span class="text-[10px] uppercase tracking-[0.4em] text-primary font-black mb-2 block">Day 01</span>
+<h3 class="bebas-font text-3xl mb-4 tracking-wide">Arrival in Puerto Natales</h3>
+<p class="text-on-surface/70 leading-relaxed mb-6">Welcome to the gateway of Patagonia. Upon arrival at the airport, your private transfer awaits to take you to our boutique lodge. In the evening, meet your expedition leader for a briefing followed by a traditional Patagonian asado dinner.</p>
+<div class="flex gap-4">
+<span class="text-[10px] bg-white/5 px-3 py-1 border border-white/10 tracking-widest uppercase">Dinner Included</span>
+<span class="text-[10px] bg-white/5 px-3 py-1 border border-white/10 tracking-widest uppercase">Luxury Lodge</span>
+</div>
+</div>
+</div>
+<!-- Day 2+ (Collapsible Style) -->
+<div class="relative pl-0 md:pl-16">
+<div class="absolute left-[-10px] top-4 w-5 h-5 bg-white/20 rounded-full ring-8 ring-background hidden md:block"></div>
+<div class="bg-surface-container-low p-8 flex justify-between items-center group cursor-pointer hover:bg-surface-container transition-colors">
+<div>
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-black mb-2 block">Day 02</span>
+<h3 class="bebas-font text-2xl tracking-wide">Torres del Paine National Park</h3>
+</div>
+<span class="material-symbols-outlined text-white/20 group-hover:text-primary transition-colors">add_circle</span>
+</div>
+</div>
+<div class="relative pl-0 md:pl-16">
+<div class="absolute left-[-10px] top-4 w-5 h-5 bg-white/20 rounded-full ring-8 ring-background hidden md:block"></div>
+<div class="bg-surface-container-low p-8 flex justify-between items-center group cursor-pointer hover:bg-surface-container transition-colors">
+<div>
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-black mb-2 block">Day 03</span>
+<h3 class="bebas-font text-2xl tracking-wide">The Base of the Towers Trek</h3>
+</div>
+<span class="material-symbols-outlined text-white/20 group-hover:text-primary transition-colors">add_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 8: Hotel Category Pricing -->
+<section class="px-8 mt-40 max-w-7xl mx-auto">
+<h2 class="bebas-font text-5xl tracking-[0.2em] text-center mb-16">EXPEDITION TIERS</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Standard -->
+<div class="bg-surface-container p-10 flex flex-col items-center text-center border-t-2 border-transparent hover:border-primary transition-all">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-bold mb-6">Essential</span>
+<h3 class="bebas-font text-3xl mb-4 uppercase">Wilderness</h3>
+<div class="text-4xl font-bold mb-8">$3,899<span class="text-sm font-normal text-white/40">/pp</span></div>
+<ul class="space-y-4 mb-10 text-on-surface/60 text-sm">
+<li>Standard Boutique Lodges</li>
+<li>Shared Transfers</li>
+<li>English Speaking Guides</li>
+<li>Full Board Meals</li>
+</ul>
+<button class="w-full py-4 bg-white/5 border border-white/10 hover:bg-white/10 transition-all font-bold tracking-widest uppercase text-xs">Select Plan</button>
+</div>
+<!-- Deluxe -->
+<div class="bg-surface-container-high p-10 flex flex-col items-center text-center border-t-2 border-primary relative">
+<div class="absolute top-0 right-0 bg-primary text-on-primary text-[8px] font-black px-4 py-1 uppercase tracking-widest">Most Popular</div>
+<span class="text-[10px] uppercase tracking-[0.4em] text-primary font-bold mb-6">Exploration</span>
+<h3 class="bebas-font text-3xl mb-4 uppercase">Panorama</h3>
+<div class="text-4xl font-bold mb-8 text-primary">$4,299<span class="text-sm font-normal text-white/40">/pp</span></div>
+<ul class="space-y-4 mb-10 text-on-surface/80 text-sm">
+<li>Premium View Hotels</li>
+<li>Semi-Private Transfers</li>
+<li>Advanced Expedition Gear</li>
+<li>Wine &amp; Dine Experiences</li>
+</ul>
+<button class="w-full py-4 bg-primary text-on-primary hover:brightness-110 transition-all font-bold tracking-widest uppercase text-xs">Select Plan</button>
+</div>
+<!-- Luxury -->
+<div class="bg-surface-container p-10 flex flex-col items-center text-center border-t-2 border-transparent hover:border-primary transition-all">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 font-bold mb-6">Prestige</span>
+<h3 class="bebas-font text-3xl mb-4 uppercase">Obsidian</h3>
+<div class="text-4xl font-bold mb-8">$5,650<span class="text-sm font-normal text-white/40">/pp</span></div>
+<ul class="space-y-4 mb-10 text-on-surface/60 text-sm">
+<li>Ultra-Luxury Eco-Domes</li>
+<li>Private 4x4 Chauffeur</li>
+<li>Personal Photographer</li>
+<li>Helicopter Glacier Tour</li>
+</ul>
+<button class="w-full py-4 bg-white/5 border border-white/10 hover:bg-white/10 transition-all font-bold tracking-widest uppercase text-xs">Select Plan</button>
+</div>
+</div>
+</section>
+<!-- Section 7: Inclusions/Exclusions -->
+<section class="px-8 mt-40 max-w-5xl mx-auto">
+<div class="glass-card grid md:grid-cols-2 p-12">
+<div class="md:pr-12 md:border-r border-white/10">
+<h3 class="bebas-font text-2xl tracking-[0.2em] mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500">check_circle</span> Inclusions
+                    </h3>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface/70 text-sm italic">
+<span class="w-1 h-1 bg-primary rounded-full"></span>
+                            All domestic flights (Santiago - Natales)
+                        </li>
+<li class="flex items-center gap-3 text-on-surface/70 text-sm italic">
+<span class="w-1 h-1 bg-primary rounded-full"></span>
+                            9 nights premium accommodation
+                        </li>
+<li class="flex items-center gap-3 text-on-surface/70 text-sm italic">
+<span class="w-1 h-1 bg-primary rounded-full"></span>
+                            Daily breakfast, 8 lunches, 5 dinners
+                        </li>
+<li class="flex items-center gap-3 text-on-surface/70 text-sm italic">
+<span class="w-1 h-1 bg-primary rounded-full"></span>
+                            Park entry fees and permit logistics
+                        </li>
+</ul>
+</div>
+<div class="md:pl-12 mt-12 md:mt-0">
+<h3 class="bebas-font text-2xl tracking-[0.2em] mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-red-400">cancel</span> Exclusions
+                    </h3>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface/40 text-sm">
+<span class="w-1 h-1 bg-white/20 rounded-full"></span>
+                            International airfare to Santiago
+                        </li>
+<li class="flex items-center gap-3 text-on-surface/40 text-sm">
+<span class="w-1 h-1 bg-white/20 rounded-full"></span>
+                            Travel &amp; evacuation insurance (Required)
+                        </li>
+<li class="flex items-center gap-3 text-on-surface/40 text-sm">
+<span class="w-1 h-1 bg-white/20 rounded-full"></span>
+                            Personal trekking equipment (boots, poles)
+                        </li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Section 10: Policies & Validity -->
+<section class="px-8 mt-40 max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
+<div>
+<h3 class="bebas-font text-3xl mb-8 tracking-widest">POLICIES</h3>
+<div class="space-y-4">
+<div class="bg-amber-500/10 border border-amber-500/20 p-6">
+<div class="flex items-center gap-3 text-amber-500 mb-2 font-bold text-xs uppercase tracking-widest">
+<span class="material-symbols-outlined">warning</span>
+                            Important Note
+                        </div>
+<p class="text-xs leading-relaxed text-amber-500/80">Weather in Patagonia is unpredictable. We reserve the right to alter itineraries for safety.</p>
+</div>
+<div class="p-6 bg-surface-container border-b border-white/5">
+<h4 class="font-bold text-sm mb-2 uppercase tracking-wide">Cancellation Policy</h4>
+<p class="text-xs text-on-surface/60">Full refund up to 60 days before departure. 50% refund 30-59 days before departure.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-end pb-4">
+<div class="p-10 border border-white/5 bg-surface-container-lowest text-center">
+<span class="text-[10px] uppercase tracking-[0.4em] text-white/40 block mb-4">Pricing Validity</span>
+<div class="flex justify-around items-center gap-4">
+<div>
+<span class="block text-[8px] uppercase tracking-widest text-primary mb-1">From</span>
+<span class="text-lg font-bold">OCT 2024</span>
+</div>
+<div class="w-8 h-[1px] bg-white/20"></div>
+<div>
+<span class="block text-[8px] uppercase tracking-widest text-primary mb-1">Until</span>
+<span class="text-lg font-bold">APR 2025</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 12: Bottom CTA -->
+<section class="px-8 mt-40 max-w-4xl mx-auto text-center py-20 border-t border-white/5">
+<h2 class="bebas-font text-6xl tracking-widest mb-4">READY TO PACK YOUR BAGS?</h2>
+<p class="dancing-font text-3xl text-primary mb-12">Your wild adventure awaits...</p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-primary text-on-primary px-12 py-5 font-black tracking-[0.2em] uppercase text-sm rounded-sm hover:scale-95 transition-all active:scale-90">Book Now</button>
+<button class="bg-transparent border border-white/20 text-white px-12 py-5 font-black tracking-[0.2em] uppercase text-sm rounded-sm hover:bg-white/5 transition-all">Talk to an Expert</button>
+</div>
+</section>
+</main>
+<!-- Section 2: Sticky Booking Bar -->
+<div class="fixed bottom-0 w-full z-50 bg-[#1a1710]/80 backdrop-blur-xl border-t border-white/10 px-8 py-4 flex flex-col md:flex-row justify-between items-center gap-6 shadow-2xl">
+<div class="flex items-center gap-8 overflow-x-auto no-scrollbar w-full md:w-auto">
+<div>
+<span class="text-[8px] uppercase tracking-[0.3em] text-white/40 block">From</span>
+<span class="text-xl font-black text-primary">$4,299<span class="text-[10px] text-white/40 font-normal ml-1">/PP</span></span>
+</div>
+<div class="h-8 w-[1px] bg-white/10 hidden md:block"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-white/40 text-sm">calendar_today</span>
+<span class="text-xs font-bold uppercase tracking-widest">10D/9N</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-white/40 text-sm">group</span>
+<span class="text-xs font-bold uppercase tracking-widest">2-10 Guests</span>
+</div>
+</div>
+<div class="flex items-center gap-8 w-full md:w-auto">
+<a class="text-[10px] uppercase tracking-[0.4em] font-bold text-white/60 hover:text-white transition-colors" href="#">Enquire</a>
+<button class="flex-1 md:flex-none px-12 py-3 bg-primary text-on-primary font-black tracking-[0.2em] uppercase text-xs rounded-sm hover:brightness-110 active:scale-95 transition-all">Book Now</button>
+</div>
+</div>
+<!-- Bottom Nav Shell (Mobile View Override Requirement Check) -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-surface-container-highest/90 backdrop-blur-xl z-50 flex justify-around items-center px-4 py-3 pb-safe border-t border-white/10 pointer-events-none opacity-0">
+<!-- Hidden as instructed to prioritize the content/booking bar -->
+</div>
+</body></html>
