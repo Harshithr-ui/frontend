@@ -3,6 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { BASE_URL } from "./config/api";
 import SEOHead from "./Components/SEO/SEOHead";
 import { generatePackageMetadata, generateBreadcrumbSchema, generateTourPackageSchema } from "./utils/seoHelpers";
+import AccessGateFlow from "./Components/includes/AccessGateFlow";
 import "./PackageDetails.css";
 
 const REFERENCE_ID = "reference";
@@ -166,6 +167,8 @@ const PackageDetails = () => {
   const [expandedDay, setExpandedDay] = useState(1);
 
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [showAccessGate, setShowAccessGate] = useState(false);
+  const [pendingAction, setPendingAction] = useState(null);
 
   /* ================= FETCH PACKAGE ================= */
   useEffect(() => {
@@ -212,7 +215,25 @@ const PackageDetails = () => {
   /* ================= FORM SUBMIT ================= */
   const handleSubmit = (e) => {
     e.preventDefault();
-    setIsSubmitted(true);
+    setPendingAction("book");
+    setShowAccessGate(true);
+  };
+
+  const handleTalkToExpert = () => {
+    setPendingAction("contact");
+    setShowAccessGate(true);
+  };
+
+  const handleAccessGateComplete = () => {
+    setShowAccessGate(false);
+
+    if (pendingAction === "book") {
+      setIsSubmitted(true);
+    } else if (pendingAction === "contact") {
+      navigate("/Support");
+    }
+
+    setPendingAction(null);
   };
 
   /* ================= SUCCESS STATE ================= */
@@ -570,7 +591,7 @@ const PackageDetails = () => {
 
             <div className="pd-form-actions">
               <button type="submit" className="pd-primary-btn">Book Now</button>
-              <button type="button" className="pd-secondary-btn" onClick={() => navigate("/Support")}>Talk To An Expert</button>
+              <button type="button" className="pd-secondary-btn" onClick={handleTalkToExpert}>Talk To An Expert</button>
             </div>
           </form>
         </section>
@@ -590,6 +611,8 @@ const PackageDetails = () => {
           <button type="button" className="pd-primary-btn" onClick={scrollToBooking}>Book Now</button>
         </div>
       </div>
+
+      {showAccessGate && <AccessGateFlow onComplete={handleAccessGateComplete} />}
     </>
   );
 };

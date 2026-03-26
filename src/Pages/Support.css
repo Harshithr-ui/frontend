@@ -199,6 +199,97 @@
   color: #f4fff8;
 }
 
+.support-faq-section {
+  padding: clamp(2.4rem, 4.6vw, 4rem) clamp(1rem, 4vw, 2.4rem) clamp(3rem, 6vw, 4.8rem);
+  background:
+    radial-gradient(circle at 10% 20%, rgba(211, 158, 23, 0.18), transparent 46%),
+    linear-gradient(180deg, #15110a 0%, #1a140b 100%);
+}
+
+.support-faq-container {
+  width: min(1040px, 100%);
+  margin: 0 auto;
+}
+
+.support-faq-eyebrow {
+  margin: 0;
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.7rem;
+  color: rgba(211, 158, 23, 0.92);
+}
+
+.support-faq-container h2 {
+  margin: 0.6rem 0 0;
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.06em;
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  color: #f4ecdf;
+}
+
+.support-faq-intro {
+  margin: 0.7rem 0 1.8rem;
+  max-width: 680px;
+  color: rgba(241, 233, 220, 0.76);
+  line-height: 1.6;
+}
+
+.support-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.support-faq-item {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+}
+
+.support-faq-question {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 1rem 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #f8f1e6;
+  font-weight: 600;
+  text-align: left;
+}
+
+.support-faq-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(211, 158, 23, 0.18);
+  color: #e8bb47;
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform 0.22s ease;
+}
+
+.support-faq-item.is-open .support-faq-icon {
+  transform: rotate(45deg);
+}
+
+.support-faq-item p {
+  margin: 0;
+  padding: 0 1.05rem 1rem;
+  color: rgba(241, 233, 220, 0.78);
+  line-height: 1.6;
+}
+
 @media (max-width: 1100px) {
   .support-cinematic-visual {
     background-attachment: scroll;
@@ -232,6 +323,10 @@
   .support-form-actions {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .support-faq-grid {
+    grid-template-columns: 1fr;
   }
 
 }

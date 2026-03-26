@@ -5,27 +5,29 @@ const LoadingScreen = () => {
   const [percentage, setPercentage] = useState(0);
 
   useEffect(() => {
-    const startTime = Date.now() + 2000; // Start after 2 seconds
-    const duration = 3000; // 3 seconds (total 5s load)
+    const startTime = Date.now();
+    const duration = 5000;
+    let frameId = null;
 
     const updatePercentage = () => {
       const now = Date.now();
       const elapsed = now - startTime;
 
-      if (elapsed < 0) {
-        requestAnimationFrame(updatePercentage);
-        return;
-      }
-
       const progress = Math.min(elapsed / duration, 1);
       setPercentage(Math.floor(progress * 100));
 
       if (progress < 1) {
-        requestAnimationFrame(updatePercentage);
+        frameId = requestAnimationFrame(updatePercentage);
       }
     };
 
     updatePercentage();
+
+    return () => {
+      if (frameId) {
+        cancelAnimationFrame(frameId);
+      }
+    };
   }, []);
 
   return (
@@ -70,6 +72,11 @@ const LoadingScreen = () => {
         <div className="percentage">
           <span>{percentage}</span>%
         </div>
+
+        <div className="loading-progress" aria-hidden="true">
+          <span style={{ width: `${percentage}%` }} />
+        </div>
+        <p className="loading-label">Loading...</p>
       </div>
     </div>
   );

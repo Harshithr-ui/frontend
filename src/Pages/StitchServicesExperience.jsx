@@ -1,4 +1,5 @@
 import useCinematicEffects from "./useCinematicEffects";
+import { useNavigate } from "react-router-dom";
 import "./StitchServicesExperience.css";
 
 const dotItems = [
@@ -49,7 +50,18 @@ const internationalCards = [
 ];
 
 export default function StitchServicesExperience() {
+  const navigate = useNavigate();
+
   useCinematicEffects();
+
+  const handleServiceBooking = (serviceName) => {
+    navigate("/Support", {
+      state: {
+        fromServiceBooking: true,
+        serviceName,
+      },
+    });
+  };
 
   return (
     <div className="cinematic-page svc-page">
@@ -102,7 +114,7 @@ export default function StitchServicesExperience() {
                   Elevating the journey before you even leave the ground. Our global network ensures
                   access to premier cabins and exclusive flight paths tailored to your itinerary.
                 </p>
-                <button type="button" className="svc-btn">Book This Service</button>
+                <button type="button" className="svc-btn" onClick={() => handleServiceBooking("Air Tickets")}>Book This Service</button>
               </div>
               <div className="svc-metric-grid svc-metric-grid-left">
                 <div>
@@ -140,7 +152,7 @@ export default function StitchServicesExperience() {
                   Navigating complex international borders with ease. Our legal team simplifies
                   documentation, ensuring your entry into over 150 countries is seamless.
                 </p>
-                <button type="button" className="svc-btn">Book This Service</button>
+                <button type="button" className="svc-btn" onClick={() => handleServiceBooking("Visa Assistance")}>Book This Service</button>
               </div>
             </div>
           </div>
@@ -158,7 +170,7 @@ export default function StitchServicesExperience() {
                   Beyond the basics. We provide comprehensive protection that covers elite medical
                   emergencies, luxury item loss, and high-stakes cancellations.
                 </p>
-                <button type="button" className="svc-btn">Book This Service</button>
+                <button type="button" className="svc-btn" onClick={() => handleServiceBooking("Travel Insurance")}>Book This Service</button>
               </div>
               <div className="svc-glass-panel">
                 <div className="svc-panel-row">
@@ -197,7 +209,7 @@ export default function StitchServicesExperience() {
                 <p>Unified billing for global corporate enterprises.</p>
               </article>
             </div>
-            <button type="button" className="svc-btn svc-btn-center">Book This Service</button>
+            <button type="button" className="svc-btn svc-btn-center" onClick={() => handleServiceBooking("Corporate Services")}>Book This Service</button>
           </div>
         </section>
 
@@ -213,7 +225,7 @@ export default function StitchServicesExperience() {
                   Elite cargo and personal goods logistics. We manage the delicate complexities of
                   international import and export laws for your valuables.
                 </p>
-                <button type="button" className="svc-btn">Book This Service</button>
+                <button type="button" className="svc-btn" onClick={() => handleServiceBooking("Customs Services")}>Book This Service</button>
               </div>
               <div className="svc-feature-stack">
                 <article>
@@ -250,7 +262,7 @@ export default function StitchServicesExperience() {
               </div>
               <div className="svc-rental-cta">
                 <p>Drive the Extraordinary</p>
-                <button type="button" className="svc-btn">Book This Service</button>
+                <button type="button" className="svc-btn" onClick={() => handleServiceBooking("Car Rentals")}>Book This Service</button>
               </div>
             </div>
           </div>
@@ -268,7 +280,7 @@ export default function StitchServicesExperience() {
                   Unveiling the hidden soul of the subcontinent. From the palaces of Rajasthan to the
                   serene backwaters of Kerala.
                 </p>
-                <button type="button" className="svc-btn">Book This Service</button>
+                <button type="button" className="svc-btn" onClick={() => handleServiceBooking("Domestic Holidays")}>Book This Service</button>
               </div>
               <div className="svc-image-stack">
                 <article>
@@ -304,7 +316,7 @@ export default function StitchServicesExperience() {
                 </article>
               ))}
             </div>
-            <button type="button" className="svc-btn svc-btn-center">Book This Service</button>
+            <button type="button" className="svc-btn svc-btn-center" onClick={() => handleServiceBooking("International Holidays")}>Book This Service</button>
           </div>
         </section>
       </main>

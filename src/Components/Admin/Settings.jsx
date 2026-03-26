@@ -36,6 +36,48 @@ const Settings = () => {
     }));
   };
 
+  const handleFaqChange = (index, field, value) => {
+    setSettings((prev) => {
+      const currentFaqs = Array.isArray(prev.faqItems) ? [...prev.faqItems] : [];
+      currentFaqs[index] = {
+        question: currentFaqs[index]?.question || "",
+        answer: currentFaqs[index]?.answer || "",
+        [field]: value,
+      };
+
+      return {
+        ...prev,
+        faqItems: currentFaqs,
+      };
+    });
+  };
+
+  const addFaqItem = () => {
+    setSettings((prev) => {
+      const currentFaqs = Array.isArray(prev.faqItems) ? [...prev.faqItems] : [];
+      if (currentFaqs.length >= 10) {
+        return prev;
+      }
+
+      return {
+        ...prev,
+        faqItems: [...currentFaqs, { question: "", answer: "" }],
+      };
+    });
+  };
+
+  const removeFaqItem = (index) => {
+    setSettings((prev) => {
+      const currentFaqs = Array.isArray(prev.faqItems) ? [...prev.faqItems] : [];
+      currentFaqs.splice(index, 1);
+
+      return {
+        ...prev,
+        faqItems: currentFaqs,
+      };
+    });
+  };
+
   const handleSave = async () => {
     const result = await updateGlobalSettings(settings);
     if (result.success) {
@@ -607,6 +649,60 @@ const Settings = () => {
                   </div>
                 </div>
               </div>
+            </div>
+          )}
+
+          {activeTab === "services" && (
+            <div className="settings-section faq-admin-section">
+              <h3>Support Page FAQs</h3>
+              <p className="faq-admin-helper">Manage the questions displayed on the Support page (up to 10).</p>
+
+              <div className="faq-admin-list">
+                {(Array.isArray(settings.faqItems) ? settings.faqItems : []).map((item, index) => (
+                  <div key={`faq-${index}`} className="faq-admin-item">
+                    <div className="faq-admin-item-header">
+                      <strong>FAQ {index + 1}</strong>
+                      <button
+                        type="button"
+                        className="btn-danger-small"
+                        onClick={() => removeFaqItem(index)}
+                        disabled={(settings.faqItems || []).length <= 1}
+                      >
+                        Remove
+                      </button>
+                    </div>
+
+                    <div className="form-group">
+                      <label>Question</label>
+                      <input
+                        type="text"
+                        value={item?.question || ""}
+                        onChange={(e) => handleFaqChange(index, "question", e.target.value)}
+                        placeholder="Enter FAQ question"
+                      />
+                    </div>
+
+                    <div className="form-group">
+                      <label>Answer</label>
+                      <textarea
+                        rows="3"
+                        value={item?.answer || ""}
+                        onChange={(e) => handleFaqChange(index, "answer", e.target.value)}
+                        placeholder="Enter FAQ answer"
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={addFaqItem}
+                disabled={(settings.faqItems || []).length >= 10}
+              >
+                Add FAQ
+              </button>
             </div>
           )}
         </div>

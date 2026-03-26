@@ -29,8 +29,6 @@ import ExploreGlobe from "./Pages/ExploreGlobe.jsx";
 import IndiaGlobe from "./Pages/IndiaGlobe.jsx";
 import ScrollToTop from "./Components/SEO/ScrollToTop.jsx";
 import { ScrollProgress } from "./Components/includes/ScrollAnimations.jsx";
-import { ContactLanyard } from "./Components/Lanyard";
-import AccessGateFlow from "./Components/includes/AccessGateFlow";
 import "./Components/includes/ScrollAnimations.css";
 import "./App.css";
 
@@ -109,46 +107,25 @@ function Layout() {
       </AnimatePresence>
 
       {showGlobalChrome && <Footer />}
-      {showGlobalChrome && <ContactLanyard />}
     </>
   );
 }
 
-function AppContent({ loading, showAccessGate, setShowAccessGate }) {
-  const location = useLocation();
-  const isAdminRoute = location.pathname.toLowerCase().startsWith("/admin");
-  const shouldShowAccessGate = !loading && showAccessGate && !isAdminRoute;
+function AppContent({ loading }) {
+  if (loading) {
+    return <LoadingScreen />;
+  }
 
-  useEffect(() => {
-    // Never show stitched gate for admin login/dashboard routes.
-    if (isAdminRoute && showAccessGate) {
-      setShowAccessGate(false);
-    }
-  }, [isAdminRoute, showAccessGate, setShowAccessGate]);
-
-  return (
-    <>
-      {loading && <LoadingScreen />}
-      {shouldShowAccessGate && (
-        <AccessGateFlow onComplete={() => setShowAccessGate(false)} />
-      )}
-      <Layout />
-    </>
-  );
+  return <Layout />;
 }
 
 function App() {
   const [loading, setLoading] = useState(true);
-  const [showAccessGate, setShowAccessGate] = useState(false);
 
   useEffect(() => {
-    // Keep loading sequence; stitched gate is skipped for admin routes.
+    // Keep loading sequence.
     const timer = setTimeout(() => {
-      const currentPath = window.location.pathname.toLowerCase();
-      const isAdminEntryRoute = currentPath.startsWith("/admin");
-
       setLoading(false);
-      setShowAccessGate(!isAdminEntryRoute);
     }, 5000);
 
     return () => clearTimeout(timer);
@@ -160,8 +137,6 @@ function App() {
         <BrowserRouter>
           <AppContent
             loading={loading}
-            showAccessGate={showAccessGate}
-            setShowAccessGate={setShowAccessGate}
           />
         </BrowserRouter>
       </SettingsProvider>

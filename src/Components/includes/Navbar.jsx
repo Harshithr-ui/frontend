@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { useSettings } from "../../context/SettingsContext";
 import logo from "../../assets/unnamed.jpg";
+import StaggeredMenu from "./StaggeredMenu";
 import "./Navbar.css";
 
 function Navbar() {
@@ -85,10 +86,19 @@ function Navbar() {
     { label: "International Holidays", to: "/International" },
   ];
 
+  const staggeredMenuItems = [
+    { label: 'Home', ariaLabel: 'Go to home page', link: '/' },
+    { label: 'About', ariaLabel: 'Learn about us', link: '/About' },
+    { label: 'Domestic', ariaLabel: 'Domestic Holidays', link: '/Domestic' },
+    { label: 'International', ariaLabel: 'International Holidays', link: '/International' },
+    { label: 'Services', ariaLabel: 'Our services', link: '/Services' },
+    { label: 'Contact', ariaLabel: 'Contact us', link: '/Support' }
+  ];
+
   return (
     <>
       <nav
-        className={`navbar navbar-expand-lg py-2 ${isPackageRoute ? "navbar-home" : "navbar-solid"} ${navHidden ? "navbar-hidden" : ""}`}
+        className={`navbar navbar-expand-lg py-2 ${isPackageRoute ? "navbar-home" : "navbar-solid"} ${navHidden && !menuOpen ? "navbar-hidden" : ""} ${menuOpen ? "menu-is-open" : ""}`}
         role="navigation"
         aria-label="Main navigation"
       >
@@ -105,7 +115,7 @@ function Navbar() {
           </div>
 
           {/* Center: Nav Links */}
-          <div className={`navbar-center ${menuOpen ? "open" : ""}`}>
+          <div className="navbar-center">
             <ul className="navbar-nav">
               {navItemsBeforeServices.map((item) => (
                 <li className="nav-item" key={item.to}>
@@ -151,6 +161,9 @@ function Navbar() {
 
           {/* Right: CTA + Mobile menu toggle */}
           <div className="navbar-right">
+            <Link to="/Support" className="navbar-support-cta" onClick={closeMenu}>
+              Support
+            </Link>
             <button
               type="button"
               className={`menu-toggle ${menuOpen ? "is-open" : ""}`}
@@ -174,6 +187,16 @@ function Navbar() {
           onClick={closeMenu}
         ></button>
       )}
+
+      <StaggeredMenu
+        position="right"
+        items={staggeredMenuItems}
+        isOpenProp={menuOpen}
+        setIsOpenProp={setMenuOpen}
+        onItemClick={closeMenu}
+        colors={['#1a1a1a', '#ce9c2b']}
+        accentColor="#ce9c2b"
+      />
     </>
   );
 }

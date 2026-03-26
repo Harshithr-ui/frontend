@@ -55,7 +55,41 @@ export const SettingsProvider = ({ children }) => {
     googleAnalyticsId: "",
     facebookPixelId: "",
     autoApproveReviews: false,
-    showStarRatings: true
+    showStarRatings: true,
+    faqItems: [
+      {
+        question: "How early should I book my trip?",
+        answer: "For best flight and hotel options, we recommend booking 4 to 8 weeks in advance for domestic trips and 8 to 12 weeks for international routes."
+      },
+      {
+        question: "Can you customize packages based on my budget?",
+        answer: "Yes. We can tailor destinations, hotel categories, and activity inclusions to match your travel style and budget range."
+      },
+      {
+        question: "Do you assist with visa documentation?",
+        answer: "Absolutely. Our team helps with document checklists, appointment guidance, and application support for multiple destinations."
+      },
+      {
+        question: "What payment options are available?",
+        answer: "We support bank transfer and standard digital payment methods. Final payment details are shared clearly during booking confirmation."
+      },
+      {
+        question: "Can I request changes after booking?",
+        answer: "Yes, modification requests are possible based on airline, hotel, and supplier policies. We will suggest the best available alternatives."
+      },
+      {
+        question: "Is travel insurance included by default?",
+        answer: "Insurance depends on the selected package. If not included, we can add a suitable plan covering medical and trip interruption needs."
+      },
+      {
+        question: "Do you provide support during the trip?",
+        answer: "Yes, we offer on-trip assistance for urgent travel issues, coordination, and support requests while you are traveling."
+      },
+      {
+        question: "How do cancellations and refunds work?",
+        answer: "Cancellation and refund terms vary by destination and supplier. We share all policies before confirmation so you have full clarity."
+      }
+    ]
   });
 
   const [loading, setLoading] = useState(true);
